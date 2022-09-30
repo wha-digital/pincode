@@ -1,4 +1,4 @@
-package main
+package pincode
 
 import (
 	"encoding/json"
