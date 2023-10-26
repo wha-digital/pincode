@@ -15,14 +15,14 @@ Already a pro? Just edit this README.md and make it your own. Want to make it ea
 
 ```
 cd existing_repo
-git remote add origin https://git.innovasive.co.th/backend/pincode.git
+git remote add origin https://gitlab.whabitofficial.com/backend/pincode.git
 git branch -M main
 git push -uf origin main
 ```
 
 ## Integrate with your tools
 
-- [ ] [Set up project integrations](https://git.innovasive.co.th/backend/pincode/-/settings/integrations)
+- [ ] [Set up project integrations](https://gitlab.whabitofficial.com/backend/pincode/-/settings/integrations)
 
 ## Collaborate with your team
 

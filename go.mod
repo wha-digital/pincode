@@ -1,11 +1,11 @@
-module git.innovasive.co.th/backend/pincode
+module gitlab.whabitofficial.com/backend/pincode
 
 go 1.17
 
 require (
-	git.innovasive.co.th/backend/helper v1.2.6
-	git.innovasive.co.th/backend/resty v1.0.1
-	github.com/spf13/cast v1.3.1
+	github.com/spf13/cast v1.5.1
+	gitlab.whabitofficial.com/backend/helper v1.3.0
+	gitlab.whabitofficial.com/backend/resty v1.1.0
 )
 
 require (
@@ -16,5 +16,5 @@ require (
 	github.com/gofrs/uuid v3.3.0+incompatible // indirect
 	github.com/guregu/null v4.0.0+incompatible // indirect
 	go.mongodb.org/mongo-driver v1.10.1 // indirect
-	golang.org/x/net v0.0.0-20211112202133-69e39bad7dc2 // indirect
+	golang.org/x/net v0.0.0-20221002022538-bcab6841153b // indirect
 )

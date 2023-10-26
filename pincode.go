@@ -6,8 +6,8 @@ import (
 	"fmt"
 	"net/http"
 
-	"git.innovasive.co.th/backend/helper"
-	_util_request "git.innovasive.co.th/backend/resty"
+	"gitlab.whabitofficial.com/backend/helper"
+	_util_request "gitlab.whabitofficial.com/backend/resty"
 	"github.com/spf13/cast"
 )
 
