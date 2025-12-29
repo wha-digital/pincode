@@ -6,9 +6,9 @@ import (
 	"fmt"
 	"net/http"
 
-	"gitlab.whabitofficial.com/backend/helper"
-	_util_request "gitlab.whabitofficial.com/backend/resty"
 	"github.com/spf13/cast"
+	helper "github.com/wha-digital/whabit-backend-helper"
+	_util_request "github.com/wha-digital/whabit-backend-resty"
 )
 
 /* PINCODE */
